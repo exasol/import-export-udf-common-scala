@@ -14,7 +14,7 @@
     </parent>
     <properties>
         <!-- Scala 2.13 properties -->
-        <scala.version>3.10.0</scala.version>
+        <scala.version>2.13.18</scala.version>
         <scala.compat.version>2.13</scala.compat.version>
         <!-- runtime dependency versions -->
         <avro.version>1.12.2</avro.version>
@@ -24,7 +24,19 @@
         <!-- test dependency versions -->
         <scalatest.version>3.3.0-SNAP4</scalatest.version>
         <scalatestplus.version>1.0.0-SNAP5</scalatestplus.version>
+        <objenesis.version>3.6</objenesis.version>
     </properties>
+    <dependencyManagement>
+        <dependencies>
+            <!-- Overrides the vulnerable 3.3 that mockito-core brings in, see CVE-2026-116486 -->
+            <dependency>
+                <groupId>org.objenesis</groupId>
+                <artifactId>objenesis</artifactId>
+                <version>${objenesis.version}</version>
+                <scope>test</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
     <dependencies>
         <dependency>
             <groupId>org.scala-lang</groupId>
