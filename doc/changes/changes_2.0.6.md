@@ -1,21 +1,20 @@
 # Import Export UDF Common Scala 2.0.6, released 2026-??-??
 
-Code name: Fixed vulnerability CVE-2026-116486 in org.objenesis:objenesis:jar:3.3:test
+Code name: Dependency updates
 
 ## Summary
 
-This release fixes the following vulnerability:
-
-### CVE-2026-116486 (CWE-386) in dependency `org.objenesis:objenesis:jar:3.3:test`
-Objenesis before 3.6 contains a type confusion vulnerability that allows code in one class loader to substitute objects into another by exploiting instantiator caching keyed on class name. When a shared ObjenesisStd instance caches instantiators by clazz.getName() in ObjenesisBase.getInstantiatorOf(), same-named classes collide, causing newInstance() to return wrong-class objects and ClassCastException failures.
-#### References
-* https://guide.sonatype.com/vulnerability/CVE-2026-116486?component-type=maven&component-name=org.objenesis%2Fobjenesis&utm_source=ossindex-client&utm_medium=integration&utm_content=1.8.1
-* http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-116486
-* https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/116xxx/CVE-2026-116486.json
+This release updates dependencies and fixes a vulnerability in a test-only dependency. It also updates the Jackson libraries used for JSON processing.
 
 ## Security
 
-* #80: Fixed vulnerability CVE-2026-116486 in dependency `org.objenesis:objenesis:jar:3.3:test`
+### CVE-2026-116486: Objenesis class-loader confusion
+
+Objenesis versions before 3.6 can confuse classes with the same name loaded by different class loaders when they share an Objenesis instance. This can cause objects of the wrong class to be returned and lead to errors. See [CVE-2026-116486](https://nvd.nist.gov/vuln/detail/CVE-2026-116486) and [issue #80](https://github.com/exasol/import-export-udf-common-scala/issues/80).
+
+The affected Objenesis 3.3 was used only when building and testing this library; it was not a runtime dependency supplied to applications using the library. Version 2.0.6 resolves Objenesis 3.6 in the library's tests. **Applications using the library do not need to update solely for this CVE.**
+
+If your application or its own tests depend on Objenesis separately, check the resolved dependency tree and update that dependency to 3.6 or later. Upgrading this library alone does not fix a separately supplied vulnerable version. Users on releases older than 2.0.5 should also review the [2.0.5 security fixes](changes_2.0.5.md).
 
 ## Dependency Updates
 
