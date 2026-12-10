@@ -52,7 +52,7 @@
 | [OpenFastTrace Maven Plugin][49]                        | [GNU General Public License v3.0][50]          |
 | [Project Keeper Maven plugin][51]                       | [The MIT License][52]                          |
 | [Scalastyle Maven Plugin][53]                           | [Apache 2.0][13]                               |
-| [spotless-maven-plugin][54]                             | [The Apache Software License, Version 2.0][7]  |
+| [Spotless Maven Plugin][54]                             | [The Apache Software License, Version 2.0][7]  |
 | [scalafix-maven-plugin][55]                             | [BSD-3-Clause][56]                             |
 | [Apache Maven Clean Plugin][57]                         | [Apache-2.0][7]                                |
 | [Apache Maven Resources Plugin][58]                     | [Apache-2.0][7]                                |
