@@ -1,4 +1,4 @@
-# Import Export UDF Common Scala 2.0.6, released 2026-??-??
+# Import Export UDF Common Scala 2.0.6, released 2026-12-10
 
 Code name: Dependency updates
 
