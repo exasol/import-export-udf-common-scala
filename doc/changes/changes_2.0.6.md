@@ -19,13 +19,22 @@ Objenesis before 3.6 contains a type confusion vulnerability that allows code in
 
 ## Dependency Updates
 
+### Compile Dependency Updates
+
+* Updated `com.fasterxml.jackson.core:jackson-databind:2.22.4` to `2.23.0`
+* Updated `com.fasterxml.jackson.module:jackson-module-scala_2.13:2.22.4` to `2.23.0`
+
 ### Test Dependency Updates
 
 * Updated `nl.jqno.equalsverifier:equalsverifier:3.19.4` to `4.5.2`
+* Updated `org.mockito:mockito-core:5.24.0` to `5.25.0`
 
 ### Plugin Dependency Updates
 
+* Updated `com.diffplug.spotless:spotless-maven-plugin:3.10.2` to `3.12.0`
 * Updated `com.exasol:error-code-crawler-maven-plugin:2.1.2` to `2.1.3`
 * Updated `com.exasol:project-keeper-maven-plugin:5.8.0` to `5.8.2`
+* Updated `net.alchim31.maven:scala-maven-plugin:4.9.10` to `4.10.2`
 * Updated `org.apache.maven.plugins:maven-surefire-plugin:3.6.0` to `3.6.1`
+* Updated `org.itsallcode:openfasttrace-maven-plugin:3.0.0` to `3.2.0`
 * Updated `org.jacoco:jacoco-maven-plugin:0.8.15` to `0.8.16`
