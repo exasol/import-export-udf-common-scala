@@ -20,7 +20,7 @@ build:
             id: run-scalafix-linting
             # Running tests is required here to avoid linter error
             # "error: SemanticDB not found: src/main/scala/com/exasol/common/file/BucketFSFileChecker.scala"
-            # Using the Maven wrapper (3.10.0) is required: the enforcer rejects the runner's preinstalled Maven
+            # Using the Maven wrapper is required: the enforcer rejects the runner's preinstalled Maven
             run: ./mvnw --batch-mode clean compile test scalafix:scalafix
     - name: release.yml
       stepCustomizations:
